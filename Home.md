@@ -1,9 +1,10 @@
 # introduction of team 13
 
 
-|s.no|name|hobbies|photo|
-|----|----|-------|-----|
-|1|sanika|singing|<img src="https://user-images.githubusercontent.com/105427847/168062666-cbc85e3c-5591-47cd-afd3-9f982fcfdb64.png" width="200">||
-|2|shama|dancing|
-|3|kushal|cricket|
-|4|aryan|gaming|
+|s.no|name|hobbies|photo|address|
+|----|----|-------|-----|-------|
+|1|sanika|singing|<img src="https://user-images.githubusercontent.com/105427847/168630223-d7107f55-feb7-45e1-a8bb-5a711edd7746.png" width=100 height=100>|
+|2|shama|dancing|<img src="https://user-images.githubusercontent.com/105427847/168631215-7346e720-303f-453a-9209-903b029612b7.png" width=100 height=100>|
+|3|kushal|cricket|<img src="https://user-images.githubusercontent.com/105427847/168631780-fcce8ce1-2595-4f7b-bea7-24ff3b5f257f.png" width=100 height=100>|
+|4|aryan|gaming|<img src="https://user-images.githubusercontent.com/105427847/168632419-5a5d7155-4ab7-46d1-8243-3897123cff6c.png" width=100 height=100>|
+
